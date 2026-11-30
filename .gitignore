@@ -1,0 +1,9 @@
+# KiCad 备份和锁定文件
+*.bak
+*.kicad_prl
+*-backups/
+*.lck
+
+# 操作系统生成的文件
+.DS_Store
+Thumbs.db
