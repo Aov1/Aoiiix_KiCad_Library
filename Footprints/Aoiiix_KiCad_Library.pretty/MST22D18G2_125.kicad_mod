@@ -1,0 +1,148 @@
+(footprint "MST22D18G2_125"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "6脚两档，立贴，手柄高度2mm，黑柄，脚距6.9mm")
+	(tags "滑动开关 双刀双掷")
+	(property "Reference" "REF**"
+		(at 0 -11.6 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "cde371a6-e65c-4818-950a-3d53ff90094f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "MST22D18G2_125"
+		(at 0 5.2 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "325aa9ad-1332-49f1-97c6-4721b169cfcc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://item.szlcsc.com/3178990.html"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1f117f18-3a1d-4973-ac18-553ee2c39a95")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "32961dc7-9f65-4df5-884c-b06170669838")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -1.75 -4.525)
+		(end 1.75 4.525)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "27861a83-b2f3-4ee7-880c-a44eb93cc9fc")
+	)
+	(fp_rect
+		(start -1 -2.4)
+		(end 1 2.4)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "99e69eea-2c5b-45a7-86ca-90df747b018a")
+	)
+	(fp_rect
+		(start -0.75 -2.15)
+		(end 0.75 -0.65)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "d5402e9c-4ba1-4a77-a111-1662e0aa9381")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 6.7 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "1b4b270f-10e0-4819-95c1-ed1acc4aff24")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -2.85 -2.5)
+		(size 1.6 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "4bb7d46b-d256-4a96-b069-7eb4a605376a")
+	)
+	(pad "2" smd roundrect
+		(at -2.85 0)
+		(size 1.6 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "1826c73a-0a25-4fd3-8ab6-6b36fdf6b902")
+	)
+	(pad "3" smd roundrect
+		(at -2.85 2.5)
+		(size 1.6 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "9c97af06-f89f-4cea-ada9-e6bb2483e5ea")
+	)
+	(pad "4" smd roundrect
+		(at 2.85 -2.5)
+		(size 1.6 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "e1f69569-f53b-43f0-a158-3bf3a6b66cfc")
+	)
+	(pad "5" smd roundrect
+		(at 2.85 0)
+		(size 1.6 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "509c2c40-7e29-42d6-972c-fdc35654ca2a")
+	)
+	(pad "6" smd roundrect
+		(at 2.85 2.5)
+		(size 1.6 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "3606378a-ce26-4f13-8b11-588db72db6b1")
+	)
+	(embedded_fonts no)
+)
